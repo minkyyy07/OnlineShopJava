@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447713702413",
+    "project_id": "lowersdss",
+    "storage_bucket": "lowersdss.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447713702413:android:5666710a6d90a5e6bf5b44",
+        "android_client_info": {
+          "package_name": "com.example.shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATV1BLcHsQ3bkBpyK2RTZnZ0v3bn5RzaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
